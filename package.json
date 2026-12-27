@@ -58,7 +58,7 @@
     "typescript": "7.0.2",
     "webpack": "5.113.0",
     "webpack-bundle-analyzer": "5.4.3",
-    "webpack-cli": "7.3.1"
+    "webpack-cli": "7.3.4"
   },
   "publishConfig": {
     "access": "public"
